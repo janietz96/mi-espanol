@@ -1,3 +1,5 @@
+UPDATE 2.1: Erst vollständiges JSON-Backup in der App exportieren. Dann index.html und sw.js aus diesem Paket in das bestehende GitHub-Repository im Hauptverzeichnis hochladen und Commit changes bestätigen. URL und Datenbank bleiben unverändert. Nach Veröffentlichung App online öffnen, schließen und erneut öffnen. Version unter Mehr > Statistik, Import & Backup prüfen. Keine Website-Daten löschen.
+
 MI ESPAÑOL 2.0 – Installation auf dem iPhone
 
 1. ZIP entpacken. Die Dateien index.html, manifest.json, sw.js, icon-192.png, icon-512.png und optional .nojekyll direkt in ein öffentliches GitHub-Repository namens mi-espanol hochladen (nicht in einen Unterordner).
