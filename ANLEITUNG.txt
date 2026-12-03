@@ -1,0 +1,9 @@
+MI ESPAÑOL 2.0 – Installation auf dem iPhone
+
+1. ZIP entpacken. Die Dateien index.html, manifest.json, sw.js, icon-192.png, icon-512.png und optional .nojekyll direkt in ein öffentliches GitHub-Repository namens mi-espanol hochladen (nicht in einen Unterordner).
+2. GitHub: Settings > Pages > Build and deployment > Source: Deploy from a branch > main > /(root) > Save. Die angezeigte HTTPS-Adresse verwenden.
+3. Auf dem iPhone in Safari öffnen. Teilen > Zum Home-Bildschirm > Hinzufügen. Falls angezeigt, Als Web-App öffnen aktivieren.
+4. Erst einmal online öffnen. Anschließend den Offline-Modus mit Flugmodus testen. Für Updates die App online öffnen.
+5. Unter Mehr regelmäßig JSON-Backups exportieren. CSV ist nur für Vokabeln, nicht Lernhistorie. Die Daten bleiben lokal; kein automatischer Abgleich zwischen Geräten.
+
+Inhalt: 1.500 Karten mit Wörtern und Wendungen, 200 vorhandene Beispielsätze, 11 Konjugationsformen für unterstützte Verben, kleine vorbereitete Übungssammlungen. Kein Anki-APKG-Import. Reflexive Imperative derzeit nicht unterstützt. Übersetzungen mit Selbstbewertung. Keine automatische KI-Generierung neuer Übungen. Sprachausgabe abhängig von installierten iOS-Stimmen. Noch nicht auf echtem iPhone getestet. Kein künstliches Kartenlimit, aber Gerätespeicher begrenzt. Die Starterkarten sind nicht von einer Lehrkraft einzeln geprüft.
